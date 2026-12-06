@@ -1,0 +1,1 @@
+var e=`/assets/video-poster-CBp_sMtL.jpg`;export{e as t};
