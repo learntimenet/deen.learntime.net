@@ -1,0 +1,1 @@
+var e=`/assets/video-poster-B1vMDZsf.jpg`;export{e as t};

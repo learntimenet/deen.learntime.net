@@ -1,1 +1,0 @@
-var e=`/assets/video-poster-DLyumjI6.jpg`;export{e as t};
