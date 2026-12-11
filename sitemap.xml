@@ -1,47 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://islam.learntime.net/</loc>
+    <loc>https://deen.learntime.net/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/about/</loc>
+    <loc>https://deen.learntime.net/about/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/games/arabic-letters/</loc>
+    <loc>https://deen.learntime.net/games/arabic-letters/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/hadith/</loc>
+    <loc>https://deen.learntime.net/hadith/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/learn/</loc>
+    <loc>https://deen.learntime.net/learn/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/lessons/five-pillars/</loc>
+    <loc>https://deen.learntime.net/lessons/five-pillars/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/prayer-times/</loc>
+    <loc>https://deen.learntime.net/prayer-times/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/stories/</loc>
+    <loc>https://deen.learntime.net/stories/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/stories/people-of-the-cave/</loc>
+    <loc>https://deen.learntime.net/stories/musa-and-khidr/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/stories/yunus/</loc>
+    <loc>https://deen.learntime.net/stories/people-of-the-cave/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://islam.learntime.net/wake-before-sunrise/</loc>
+    <loc>https://deen.learntime.net/stories/yunus/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://deen.learntime.net/wake-before-sunrise/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>

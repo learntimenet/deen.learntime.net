@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://islam.learntime.net/sitemap.xml
+Sitemap: https://deen.learntime.net/sitemap.xml
