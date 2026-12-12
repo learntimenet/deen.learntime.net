@@ -1,1 +1,0 @@
-var e=[{key:`fajr`,name:`Fajr`,arabic:`الفجر`,isPrayer:!0},{key:`sunrise`,name:`Sunrise`,arabic:`الشروق`,isPrayer:!1},{key:`dhuhr`,name:`Dhuhr`,arabic:`الظهر`,isPrayer:!0},{key:`asr`,name:`Asr`,arabic:`العصر`,isPrayer:!0},{key:`maghrib`,name:`Maghrib`,arabic:`المغرب`,isPrayer:!0},{key:`isha`,name:`Isha`,arabic:`العشاء`,isPrayer:!0}];export{e as t};
